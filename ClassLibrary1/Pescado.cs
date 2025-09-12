@@ -7,11 +7,17 @@ using System.Threading.Tasks;
 
 namespace Ejercicio_Restaurante
 {
-    public class Pescado : Comidas
+    public class Pescado : Comida
     {
         public string Tipo { get; set; }
         public bool EstaDespinado { get; set; }
-        public Pescado(string tipo, bool estaDespinado) : base("Pescado", false);
 
+        public Pescado(string tipo, bool estaDespinado)
+        {
+            Nombre = Nombre;
+            Precio = Precio;
+            Tipo = tipo;
+            EstaDespinado = estaDespinado;
+        }
     }
 }
